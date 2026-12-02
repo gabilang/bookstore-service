@@ -35,7 +35,7 @@ isolated service http:InterceptableService /books on new http:Listener(port) {
         return book;
     }
 
-    # Creates a new book entry.
+    # Creates a new book.
     #
     # + book - the book details
     # + return - 201 with the created book, or 400 if the payload is invalid
